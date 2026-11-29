@@ -34,11 +34,11 @@ Requirements: git, the `gh` CLI for pull requests, and Node 18+ with Chrome, Chr
 
 ### hldd-to-cards
 
-Ask your agent something like "break the Claude HLDD into cards" or `/hldd-to-cards <link>`.
+Ask your agent something like "break the checkout HLDD into cards" or `/hldd-to-cards <link>`.
 
 - Reads the HLDD, its PRD and the code the cards will touch.
 - Each card is one pull request, ends in something you can check, and lists the cards it needs first. Prep work and open questions become their own cards, done first.
-- Checks that every "Done when" item in the PRD is covered, shows you the list, and creates the cards only after you agree.
+- Checks that every acceptance criterion in the PRD is covered, shows you the list, and creates the cards only after you agree.
 - Finds the board in the project's agent docs (`CLAUDE.md`, `AGENTS.md`, `docs/agents/`) or asks.
 
 Requirements: a tool that can read the HLDD and write to the board, such as a Notion connector.
